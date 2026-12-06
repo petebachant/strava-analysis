@@ -43,14 +43,14 @@ stages:
     outs:
     - path: data/activities
       hash: md5
-      md5: 93df6360d6455a65708130876c8e8d22.dir
-      size: 2796719
-      nfiles: 1391
+      md5: bf8082322bd686fc7364b860f63dd125.dir
+      size: 2799253
+      nfiles: 1392
     - path: data/timeseries
       hash: md5
-      md5: 65225b1cf95028d03bfa342cbb505a2c.dir
-      size: 124379101
-      nfiles: 1391
+      md5: 453d2b65ea9c0deec2341eccf5cc078c.dir
+      size: 124612701
+      nfiles: 1392
   plot-weekly-dists:
     cmd: calkit xenv -n main --no-check -- python scripts/plot-weekly-dists.py
     deps:
@@ -60,14 +60,14 @@ stages:
       size: 5
     - path: data/activities
       hash: md5
-      md5: 93df6360d6455a65708130876c8e8d22.dir
-      size: 2796719
-      nfiles: 1391
+      md5: bf8082322bd686fc7364b860f63dd125.dir
+      size: 2799253
+      nfiles: 1392
     - path: data/timeseries
       hash: md5
-      md5: 65225b1cf95028d03bfa342cbb505a2c.dir
-      size: 124379101
-      nfiles: 1391
+      md5: 453d2b65ea9c0deec2341eccf5cc078c.dir
+      size: 124612701
+      nfiles: 1392
     - path: pypkg
       hash: md5
       md5: 143200c3878f53871ce028a293218e16.dir
@@ -88,12 +88,12 @@ stages:
     outs:
     - path: figures/dists-latest-week.json
       hash: md5
-      md5: acf351c8e626f6a9624b7ae97f5550e9
-      size: 7803
+      md5: bdd969df3d706e2291b482905e39fce2
+      size: 7787
     - path: figures/weekly-dists-24-weeks.json
       hash: md5
-      md5: e1fdfdef513364689aead419303ddc1d
-      size: 27556
+      md5: cd2ca66e5e9beb3bf7a35cf777ffee59
+      size: 27505
   plot-weekly-energy:
     cmd: calkit xenv -n main --no-check -- python scripts/plot-weekly-energy.py
     deps:
@@ -103,9 +103,9 @@ stages:
       size: 5
     - path: data/activities
       hash: md5
-      md5: 93df6360d6455a65708130876c8e8d22.dir
-      size: 2796719
-      nfiles: 1391
+      md5: bf8082322bd686fc7364b860f63dd125.dir
+      size: 2799253
+      nfiles: 1392
     - path: pypkg
       hash: md5
       md5: 143200c3878f53871ce028a293218e16.dir
@@ -122,8 +122,8 @@ stages:
     outs:
     - path: figures/weekly-energy.json
       hash: md5
-      md5: 53a9851c9a000f878fdf620c76470e3c
-      size: 12459
+      md5: f1fa3c032015d98232bbcc234acfc135
+      size: 12460
   _check_env_main:
     cmd: uv sync
     deps:
