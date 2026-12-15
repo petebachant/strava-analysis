@@ -1,11 +1,11 @@
 {
   "get-data": {
-    "start_time": "2026-12-14T02:06:33.562000",
-    "end_time": "2026-12-14T02:06:41.278000",
+    "start_time": "2026-12-15T02:06:33.716000",
+    "end_time": "2026-12-15T02:06:40.720000",
     "environment": "main",
-    "git_rev": "30d60ccfbc04132345b9034cb8d5b242543e4994",
+    "git_rev": "5e11955dab872689118fd5f51132bc866dd94192",
     "git_dirty": false,
-    "dvc_lock_hash": "sha256:843fda541352f0b06633e14975e5ad69343cacfc0dd6dad91d2081b008743150",
+    "dvc_lock_hash": "sha256:30fca695f5746f14e6da7a59bfef5687ba16d9a70c03375df0fbbee6fd36379a",
     "calkit_version": "0.55.3",
     "system": {
       "machine_id": "88bf76acbc8c4b1db5b59f7a17812259",
@@ -18,12 +18,12 @@
     }
   },
   "plot-weekly-dists": {
-    "start_time": "2026-12-14T02:06:41.278000",
-    "end_time": "2026-12-14T02:06:44.617000",
+    "start_time": "2026-12-15T02:06:40.720000",
+    "end_time": "2026-12-15T02:06:44.147000",
     "environment": "main",
-    "git_rev": "30d60ccfbc04132345b9034cb8d5b242543e4994",
+    "git_rev": "5e11955dab872689118fd5f51132bc866dd94192",
     "git_dirty": false,
-    "dvc_lock_hash": "sha256:4c23d278c9abd136ff66d57455c20cc236da4157d59ebdb68dbc1255f07dd6e9",
+    "dvc_lock_hash": "sha256:10c541139776fe39d9e54051efadab04966676d6a3ff414eb25516ae5ba37934",
     "calkit_version": "0.55.3",
     "system": {
       "machine_id": "88bf76acbc8c4b1db5b59f7a17812259",
@@ -36,12 +36,12 @@
     }
   },
   "plot-weekly-energy": {
-    "start_time": "2026-12-14T02:06:44.617000",
-    "end_time": "2026-12-14T02:06:46.653000",
+    "start_time": "2026-12-15T02:06:44.147000",
+    "end_time": "2026-12-15T02:06:46.208000",
     "environment": "main",
-    "git_rev": "30d60ccfbc04132345b9034cb8d5b242543e4994",
+    "git_rev": "5e11955dab872689118fd5f51132bc866dd94192",
     "git_dirty": false,
-    "dvc_lock_hash": "sha256:fdf21893fc30c602f0b4aa3934b4afa7f2c98cb8da1f9bef6386b532eb775815",
+    "dvc_lock_hash": "sha256:eb6e902c81519bea64322e599bf192e48479de821fb0e82130fd4a10ebe8dc59",
     "calkit_version": "0.55.3",
     "system": {
       "machine_id": "88bf76acbc8c4b1db5b59f7a17812259",
