@@ -3,3 +3,7 @@
 # https://dvc.org/doc/user-guide/dvcignore
 *.DS_Store
 pypkg/__pycache__/
+
+# >>> calkit environment source ignores (managed by calkit) >>>
+/pypkg/**/__pycache__/
+# <<< calkit environment source ignores <<<
