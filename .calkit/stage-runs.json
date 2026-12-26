@@ -1,12 +1,12 @@
 {
   "get-data": {
-    "start_time": "2026-12-25T02:05:14.944000",
-    "end_time": "2026-12-25T02:05:23.141000",
+    "start_time": "2026-12-26T02:04:46.025000",
+    "end_time": "2026-12-26T02:04:54.116000",
     "environment": "main",
-    "git_rev": "2228e5772bf7d3fcc91ef1762e5c5a1dfeb683dd",
+    "git_rev": "637633eb8a0f0538a014f8c44e7fa8382e2e622f",
     "git_dirty": false,
-    "dvc_lock_hash": "sha256:1f26176398413f341f567371885b2f4927714323efe081db71630d20cfc7370c",
-    "calkit_version": "0.56.0",
+    "dvc_lock_hash": "sha256:4b1323a62a3cd4f5a1e2d4587fc9c930062d425e572dd60332285f1066eb2c43",
+    "calkit_version": "0.57.0",
     "system": {
       "machine_id": "5ccdd1910c0641b2af53aac32049f007",
       "os": "Linux",
@@ -18,13 +18,13 @@
     }
   },
   "plot-weekly-dists": {
-    "start_time": "2026-12-25T02:05:23.141000",
-    "end_time": "2026-12-25T02:05:27.559000",
+    "start_time": "2026-12-26T02:04:54.116000",
+    "end_time": "2026-12-26T02:04:58.264000",
     "environment": "main",
-    "git_rev": "2228e5772bf7d3fcc91ef1762e5c5a1dfeb683dd",
+    "git_rev": "637633eb8a0f0538a014f8c44e7fa8382e2e622f",
     "git_dirty": false,
-    "dvc_lock_hash": "sha256:4738df3c2d886fcfc4e2b1290c62e71b8a821b2ef2d7b279153eaacbfd3b92af",
-    "calkit_version": "0.56.0",
+    "dvc_lock_hash": "sha256:ac489f6e02fc44d6ade8b161a85cfe5ebf9ec5fc06967eec1a12e0e283378450",
+    "calkit_version": "0.57.0",
     "system": {
       "machine_id": "5ccdd1910c0641b2af53aac32049f007",
       "os": "Linux",
@@ -36,13 +36,13 @@
     }
   },
   "plot-weekly-energy": {
-    "start_time": "2026-12-25T02:05:27.559000",
-    "end_time": "2026-12-25T02:05:30.363000",
+    "start_time": "2026-12-26T02:04:58.264000",
+    "end_time": "2026-12-26T02:05:00.746000",
     "environment": "main",
-    "git_rev": "2228e5772bf7d3fcc91ef1762e5c5a1dfeb683dd",
+    "git_rev": "637633eb8a0f0538a014f8c44e7fa8382e2e622f",
     "git_dirty": false,
-    "dvc_lock_hash": "sha256:2e123808b9a1acb31428fad1d3ec6d99c33da5df7101b5a3279d3fcad2103cf3",
-    "calkit_version": "0.56.0",
+    "dvc_lock_hash": "sha256:7cd1144d18a2d897c3c1fb794a3e7ef4a286aedea019736dc65a2dd0d431b82f",
+    "calkit_version": "0.57.0",
     "system": {
       "machine_id": "5ccdd1910c0641b2af53aac32049f007",
       "os": "Linux",
